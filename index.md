@@ -12,7 +12,7 @@ humantime: "9:00 am - 5:00 pm Pacific Standard Time (UTC-8), which is 17:00 - 01
 startdate: 2027-02-18
 enddate: 2027-02-19
 instructor: ["Ruwini Kaushalya Rupasinghe", "Sanjay Fuloria", "Nil Tianchen Mu", "Broncio Aguilar-Sanjuan"]
-helper: []
+helper: ["TBD"]
 email: ["tladera2@fredhutch.org"]
 # Optional variables
 collaborative_notes:
